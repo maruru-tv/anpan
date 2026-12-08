@@ -42,7 +42,7 @@ td:first-child{padding-left:12px}
 .score{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}.score .st{color:#e6a100;margin-right:2px}
 .tab.sc{border-color:#e6a100;color:light-dark(#9a6b00,#ffd400)}.tab.sc[aria-selected=true]{background:#e6a100;border-color:#e6a100;color:#fff}
 .sep{width:1px;align-self:stretch;background:var(--line);margin:0 4px}
-.ch{margin:6px 0 0}.ch a{display:inline-flex;align-items:center;gap:8px;min-height:40px;font-weight:700;color:#1d1a16}
+.ch{margin:16px 0 0}.ch a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;color:var(--ink)}
 .side{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .upd{margin:0;font-size:12px;font-weight:700;white-space:nowrap}
 .ch .ic{position:relative;width:28px;height:20px;border-radius:6px;background:var(--red);flex:none}
@@ -53,7 +53,7 @@ td:first-child{padding-left:12px}
 .yt .s::after{content:"";position:absolute;left:10px;top:5px;border-style:solid;border-width:4px 0 4px 7px;border-color:transparent transparent transparent #fff}
 .yt{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 12px;border-radius:8px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
 .yt .s,th .s,.score .s{display:none}
-h1 .w{display:inline-block}
+h1 .w,.ch .w{display:inline-block}
 @media(max-width:600px){
  table{font-size:12px}
  thead th{font-size:11px;padding:8px 4px}thead th:first-child{padding-left:8px}
@@ -66,15 +66,15 @@ h1 .w{display:inline-block}
  .yt{min-height:32px;min-width:30px;padding:0;background:none}.yt .l,th .l{display:none}th .s{display:inline}.yt .s{display:inline-block}
  .tabs{gap:5px;flex-wrap:nowrap}.tab{padding:0 11px;font-size:13px;min-height:40px}.sep{margin:0 1px}
  h1{font-size:24px}.lead{font-size:13px}.total{padding:8px 10px}
- .ch a{font-size:13px;min-height:36px}.upd{font-size:10px}.tabs{margin-top:16px}
+ .ch a{font-size:13px;min-height:40px}.upd{font-size:10px}
 }
 </style></head><body>
 <header><div class="in"><div class="top"><div><h1><span class="w">まるるTV</span><span class="w">あんぱん一覧</span></h1>
 <p class="lead">動画で紹介したあんぱんを一覧化しています！</p></div>
 <div class="side"><div class="total" aria-label="全59回">59<small>回</small></div>
-<p class="upd">最終更新日：2026年12月8日</p></div></div>
-<p class="ch"><a href="https://www.youtube.com/channel/UC9G-wRsKUZTZcNXdj7oTJVw"><span class="ic" aria-hidden="true"></span>まるるTV（YouTube チャンネル）</a></p></div></header>
+<p class="upd">最終更新日：2026年12月8日</p></div></div></div></header>
 <main class="in">
+<p class="ch"><a href="https://www.youtube.com/channel/UC9G-wRsKUZTZcNXdj7oTJVw"><span class="ic" aria-hidden="true"></span><span><span class="w">まるるTV（YouTube チャンネル）：</span><span class="w">平日毎日21時更新！！</span></span></a></p>
 <div class="tabs" role="tablist"><button class="tab" role="tab" data-k="y2025">2025年</button><button class="tab" role="tab" data-k="y2026">2026年</button><span class="sep" aria-hidden="true"></span><button class="tab sc" role="tab" data-k="s5">★5</button><button class="tab sc" role="tab" data-k="s4">★4</button><button class="tab sc" role="tab" data-k="s3">★3</button></div>
 <p class="range" id="range"></p>
 <table><thead><tr><th>回</th><th>投稿日</th><th>画像</th><th class="mkcol">メーカー</th><th>商品名</th><th><span class="l">食べた回数</span><span class="s">回数</span></th><th>採点</th><th>動画</th></tr></thead>
@@ -135,4 +135,4 @@ fromHash();
 
 
 
-<!-- build:20261208145057 -->
+<!-- build:20261208145441 -->
