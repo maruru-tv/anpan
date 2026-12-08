@@ -103,8 +103,12 @@ function pick(k) {
   const nos = list.map(e => e.no);
   return [list, list.length ? `${y}年 ${Math.min(...nos)}〜${Math.max(...nos)}回目（${list.length}回）` : ''];
 }
+let lastYear = years[years.length - 1];   // ★の絞り込みを解除したときに戻る年
+let cur = '';
 function show(k) {
   if (!keys.includes(k)) k = years[years.length - 1];
+  if (k[0] === 'y') lastYear = k;
+  cur = k;
   tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.k === k)));
   const [list, label] = pick(k);
   range.textContent = label;
@@ -124,8 +128,10 @@ function show(k) {
   }).join('');
 }
 tabs.forEach(t => t.addEventListener('click', () => {
-  show(t.dataset.k);
-  try { history.replaceState(null, '', '#' + t.dataset.k); } catch (_) {}
+  // 選択中の★をもう一度押したら絞り込みを解除して、直前に見ていた年に戻る（2026-12-08 ユーザー指示）
+  const k = (t.dataset.k[0] === 's' && t.dataset.k === cur) ? lastYear : t.dataset.k;
+  show(k);
+  try { history.replaceState(null, '', '#' + k); } catch (_) {}
 }));
 const fromHash = () => show(location.hash.slice(1));
 window.addEventListener('hashchange', fromHash);
@@ -137,4 +143,4 @@ fromHash();
 
 
 
-<!-- build:20261208151341 -->
+<!-- build:20261208151612 -->
